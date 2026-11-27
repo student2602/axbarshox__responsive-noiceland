@@ -1,0 +1,501 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 10px;
+  margin: 0 auto;
+}
+
+hr {
+  color: #E6E6E6;
+}
+
+.header {
+  padding: 35px 0;
+  position: relative;
+  z-index: 19;
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #E6E6E6;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+}
+.header__item {
+  margin-right: 40px;
+}
+.header__item:last-child {
+  margin-right: 0;
+}
+.header__item-link {
+  color: black;
+}
+
+@media only screen and (max-width: 550px) {
+  .header {
+    padding: 22px 0;
+  }
+  .header__nav {
+    position: absolute;
+    top: -100vh;
+    left: 0;
+    transition: 400ms;
+    width: 100%;
+    background: #FFFFFF;
+    background: linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(0, 0, 0) 100%);
+    height: calc(100vh - 80px);
+    z-index: 1;
+  }
+  .header__nav--open {
+    top: 80px;
+  }
+  .header__item-link {
+    color: #fff;
+    font-size: 22px;
+  }
+  .header__item {
+    margin: 0;
+    margin-bottom: 45px;
+  }
+  .header__list {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+  }
+}
+.hamburger--close {
+  display: none;
+  background-image: url(../../img/hamburger--close.png);
+  width: 30px;
+  height: 25px;
+  background-position: center center;
+  background-size: cover;
+  border: none;
+}
+
+.hamburger--open {
+  background-image: url(../../img/hamburger--open.png);
+  background-position: center center;
+}
+
+@media only screen and (max-width: 550px) {
+  .hamburger {
+    display: inline-block;
+  }
+}
+.intro {
+  margin-top: 50px;
+}
+.intro__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.intro__box {
+  margin-left: 10px;
+  max-width: 429px;
+}
+.intro__title {
+  margin-bottom: 27px;
+}
+.intro__text {
+  color: #999999;
+  font-family: "Libre Franklin";
+  margin-bottom: 18px;
+}
+.intro__information {
+  color: #666666;
+  margin-bottom: 28px;
+  font-family: "Source Sans 3";
+}
+.intro__person-name {
+  font-family: "Libre Franklin";
+}
+
+@media only screen and (max-width: 980px) {
+  .intro__img {
+    width: 600px;
+    height: auto;
+  }
+}
+@media only screen and (max-width: 840px) {
+  .intro__img {
+    width: 500px;
+  }
+}
+@media only screen and (max-width: 735px) {
+  .intro__container {
+    flex-direction: column;
+  }
+  .intro__img {
+    width: 100%;
+  }
+  .intro__box {
+    margin: 0;
+    margin-top: 24px;
+    max-width: 100%;
+    text-align: center;
+  }
+}
+.posts__list {
+  margin-top: 29px;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1220px;
+}
+.posts__item-text {
+  color: #999999;
+  margin-top: 24px;
+}
+.posts__item-title {
+  max-width: 383px;
+  font-family: "Tenor Sans";
+  margin-top: 24px;
+}
+.posts__person-name {
+  margin-top: 15px;
+  margin-bottom: 49px;
+}
+.posts__item-img {
+  margin-left: 3px;
+  margin-right: 3px;
+}
+
+@media only screen and (max-width: 1180px) {
+  .posts__list {
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 794px) {
+  .posts__item-second {
+    text-align: center;
+    margin-left: 4px;
+  }
+}
+.information {
+  margin-top: 65px;
+}
+.information__container {
+  border-top: 1px solid rgba(230, 230, 230, 0.9019607843);
+  justify-content: center;
+  text-align: center;
+}
+.information__text {
+  color: #999999;
+  margin-top: 89px;
+  margin-bottom: 29px;
+  font-family: "Libre Franklin";
+  text-align: left;
+}
+.information__item-text {
+  color: #999999;
+  margin-top: 25px;
+  margin-bottom: 18px;
+}
+.information__item-slogan {
+  font-family: "Tenor Sans";
+  max-width: 276px;
+  margin-bottom: 20px;
+}
+.information__item {
+  max-width: 305px;
+  text-align: center;
+}
+.information__person-name {
+  font-family: "Libre Franklin";
+}
+.information__img {
+  width: 285px;
+  height: auto;
+}
+.information__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 100px;
+  text-align: left;
+}
+.information__link {
+  font-family: "Libre Franklin";
+  color: #000;
+  padding: 21px 36px;
+  border: 1px solid #000;
+  margin-bottom: 90px;
+}
+
+@media only screen and (max-width: 1170px) {
+  .information__list {
+    justify-content: center;
+  }
+}
+.future {
+  margin-top: 90px;
+}
+.future__text {
+  color: #999999;
+  margin-left: 10px;
+  text-align: left;
+  margin-top: 90px;
+}
+.future__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+  text-align: center;
+  border-top: 1px solid #E6E6E6;
+}
+.future__img {
+  margin-top: 24px;
+}
+.future__list {
+  justify-content: center;
+  width: 100%;
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 64px;
+}
+.future__item {
+  max-width: 610px;
+  justify-content: center;
+}
+.future__item-text {
+  color: #999999;
+  text-align: left;
+  margin-top: 25px;
+  margin-bottom: 18px;
+}
+.future__item-title {
+  text-align: left;
+  font-family: "Tenor Sans";
+}
+.future__person-name {
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 49px;
+}
+
+@media only screen and (max-width: 625px) {
+  .future__img {
+    width: 500px;
+  }
+  .future__item-text {
+    text-align: center;
+  }
+  .future__item-title {
+    text-align: center;
+  }
+  .future__person-name {
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 515px) {
+  .future__img {
+    width: 400px;
+  }
+  .future__item-title {
+    max-width: 400px;
+  }
+}
+@media only screen and (max-width: 415px) {
+  .future__img {
+    width: 350px;
+  }
+  .future__item-title {
+    max-width: 350px;
+  }
+}
+@media only screen and (max-width: 365px) {
+  .future__img {
+    width: 300px;
+  }
+  .future__item-title {
+    max-width: 300px;
+  }
+  .future__list {
+    justify-content: space-around;
+  }
+}
+.footer__container {
+  margin: 0 auto;
+  background-color: #141414;
+  justify-content: center;
+}
+.footer__text {
+  color: #666666;
+  margin-top: 95px;
+}
+.footer__logo {
+  margin-top: 93px;
+  margin-left: 120px;
+  margin-right: 15px;
+  margin-bottom: 62px;
+}
+.footer__box {
+  display: flex;
+  border-bottom: 1px solid #4D4D4D;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.footer__list {
+  display: flex;
+  margin-bottom: 40px;
+  max-width: 100%;
+  margin-left: 120px;
+  flex-wrap: wrap;
+}
+.footer__catigories {
+  display: block;
+  color: white;
+}
+.footer__catigorias-title {
+  color: #666666;
+  margin-top: 60px;
+  margin-left: 120px;
+  margin-bottom: 20px;
+}
+.footer__link-first {
+  color: white;
+}
+.footer__link-second {
+  color: white;
+}
+.footer__item {
+  max-width: 133px;
+  justify-content: space-between;
+  margin-right: 20px;
+}
+.footer__wrapper {
+  display: flex;
+  margin-bottom: 40px;
+  max-width: 100%;
+}
+.footer__link {
+  color: white;
+  background-color: #000000;
+  padding: 18px 24px 18px 24px;
+  align-items: center;
+}
+.footer__input-text {
+  color: #666666;
+  margin-bottom: 20px;
+  top: -10px;
+}
+.footer__input {
+  padding: 18px 24px;
+}
+.footer__input-div {
+  margin-left: 114px;
+}
+.footer__collection {
+  display: flex;
+}
+.footer__object {
+  margin-right: 139px;
+  margin-top: 55px;
+}
+.footer__object:last-child {
+  margin-right: 0;
+}
+.footer__item-title {
+  color: #666666;
+}
+.footer__item-text {
+  color: #ffffff;
+}
+.footer__item-div {
+  display: flex;
+  max-width: 300px;
+}
+
+@media only screen and (max-width: 1020px) {
+  .footer__item {
+    display: none;
+  }
+  .footer__catigorias-title {
+    display: none;
+  }
+  .footer__wrapper {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    margin-right: 0px;
+  }
+}
+@media only screen and (max-width: 720px) {
+  .footer__wrapper {
+    display: block;
+    margin-left: 70px;
+  }
+  .footer__list {
+    display: block;
+  }
+  .footer__object {
+    margin-left: 0px;
+    max-width: 300px;
+    margin-right: 0px;
+  }
+  .footer__text {
+    display: none;
+  }
+  .footer__box {
+    justify-content: center;
+  }
+  .footer__logo {
+    margin-left: 0px;
+  }
+}
+/* libre-franklin-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Libre Franklin";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/libre-franklin-v20-latin-regular.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/source-sans-3-v20-latin-regular.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* tenor-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Tenor Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/tenor-sans-v21-latin-regular.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}/*# sourceMappingURL=main.css.map */

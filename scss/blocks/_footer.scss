@@ -1,0 +1,132 @@
+.footer{
+    &__container{
+        margin: 0 auto;
+        background-color: #141414;
+        justify-content: center;
+    }
+    &__text{
+        color: #666666;
+        margin-top: 95px;
+    }
+    &__logo{
+        margin-top: 93px;
+        margin-left: 120px;
+        margin-right: 15px;
+        margin-bottom: 62px;
+    }
+    &__box{
+        display: flex;
+        border-bottom: 1px solid #4D4D4D;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+    &__list{
+        display: flex;
+        margin-bottom: 40px;
+        max-width: 100%;
+        margin-left: 120px;
+        flex-wrap: wrap;
+    }
+    &__catigories{
+        display: block;
+        color: white;
+    }
+    &__catigorias-title{
+        color: #666666;
+        margin-top: 60px;
+        margin-left: 120px;
+        margin-bottom: 20px;
+    }
+    &__link-first{
+        color: white;
+    }
+    &__link-second{
+        color: white;
+    }
+    &__item{
+        max-width: 133px;
+        justify-content: space-between;
+        margin-right: 20px;
+    }
+    &__wrapper{
+        display: flex;
+        margin-bottom: 40px;
+        max-width: 100%;
+    }
+    &__link{
+        color: white;
+        background-color: #000000;
+        padding: 18px 24px 18px 24px;
+        align-items: center;
+    }
+    &__input-text{
+        color: #666666;
+        margin-bottom: 20px;
+        top: -10px;
+    }
+    &__input{
+        padding: 18px 24px;
+    }
+    &__input-div{
+        margin-left: 114px;
+    }
+    &__collection{
+        display: flex;
+    }
+    &__object{
+        margin-right: 139px;
+        margin-top: 55px;
+        &:last-child{
+            margin-right: 0;
+        }
+    }
+    &__item-title{
+        color: #666666;
+    }
+    &__item-text{
+        color: #ffffff;
+    }
+    &__item-div{
+        display: flex;
+        max-width: 300px;
+    }
+}
+@media only screen and (max-width:1020px){
+    .footer{
+        &__item{
+            display: none;
+        }
+        &__catigorias-title{
+            display: none;
+        }
+        &__wrapper{
+            display: block;
+            justify-content: center;
+            text-align: center;
+            margin-right: 0px;
+        }
+    }
+}
+@media only screen and (max-width:720px){
+    .footer__wrapper{
+        display: block;
+        margin-left: 70px;
+    }
+    .footer__list{
+        display: block;
+    }
+    .footer__object{
+        margin-left: 0px;
+        max-width: 300px;
+        margin-right: 0px;
+    }
+    .footer__text{
+        display: none;
+    }
+    .footer__box{
+        justify-content: center;
+    }
+    .footer__logo{
+        margin-left: 0px;
+    }
+}

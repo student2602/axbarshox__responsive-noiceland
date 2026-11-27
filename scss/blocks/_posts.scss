@@ -1,0 +1,38 @@
+.posts{
+    &__list{
+        margin-top: 29px;
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1220px;
+    }
+    &__item-text{
+        color: #999999;
+        margin-top: 24px;
+    }
+    &__item-title{
+        max-width: 383px;
+        font-family: 'Tenor Sans';
+        margin-top: 24px;
+    }
+    &__person-name{
+        margin-top: 15px;
+        margin-bottom: 49px;
+    }
+    &__item-img{
+        margin-left: 3px;
+        margin-right: 3px;
+    }
+}
+@media only screen and (max-width:1180px){
+    .posts__list{
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+    }
+}
+@media only screen and (max-width:794px){
+    .posts__item-second{
+        text-align: center;
+        margin-left: 4px;
+    }
+}

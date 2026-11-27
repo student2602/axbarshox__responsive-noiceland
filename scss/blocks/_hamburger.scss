@@ -1,0 +1,21 @@
+.hamburger--close {
+    display: none;
+    background-image: url(../../img/hamburger--close.png);
+    width: 30px;
+    height: 25px;
+    background-position: center center;
+    background-size: cover;
+    border: none;
+}
+
+.hamburger--open {
+    background-image: url(../../img/hamburger--open.png);
+    background-position: center center;
+
+}
+
+@media only screen and (max-width:550px) {
+    .hamburger {
+        display: inline-block;
+    }
+}

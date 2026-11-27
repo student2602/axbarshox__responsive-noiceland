@@ -1,0 +1,88 @@
+.future{
+    margin-top: 90px;
+    &__text{
+        color: #999999;
+        margin-left: 10px;
+        text-align: left;
+        margin-top: 90px;
+    }
+    &__container{
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        justify-content: center;
+        text-align: center;
+        border-top: 1px solid #E6E6E6;
+    }
+    &__img{
+        margin-top: 24px;
+    }
+    &__list{
+        justify-content: center;
+        width: 100%;
+        margin-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: 64px;
+    }
+    &__item{
+        max-width: 610px;
+        justify-content: center;
+    }
+    &__item-text{
+        color: #999999;
+        text-align: left;
+        margin-top: 25px;
+        margin-bottom: 18px;
+    }
+    &__item-title{
+        text-align: left;
+        font-family: 'Tenor Sans';
+    }
+    &__person-name{
+        text-align: left;
+        margin-top: 15px;
+        margin-bottom: 49px;
+    }
+}
+@media only screen and (max-width:625px){
+    .future__img{
+        width: 500px;
+    }
+    .future__item-text{
+        text-align: center;
+    }
+    .future__item-title{
+        text-align: center;
+    }
+    .future__person-name{
+        text-align: center;
+    }
+}
+@media only screen and (max-width:515px){
+    .future__img{
+        width: 400px;
+    }
+    .future__item-title{
+        max-width: 400px;
+    }
+}
+@media only screen and (max-width:415px){
+    .future__img{
+        width: 350px;
+    }
+    .future__item-title{
+        max-width: 350px;
+    }
+}
+@media only screen and (max-width:365px){
+    .future__img{
+        width: 300px;
+    }
+    .future__item-title{
+        max-width: 300px;
+    }
+    .future__list{
+        justify-content: space-around;
+    }
+}

@@ -1,0 +1,70 @@
+.intro {
+  margin-top: 50px;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+  }
+
+  &__box {
+    margin-left: 10px;
+    max-width: 429px;
+
+  }
+
+  &__title {
+
+    margin-bottom: 27px;
+  }
+
+  &__text {
+    color: #999999;
+    font-family: 'Libre Franklin';
+    margin-bottom: 18px;
+  }
+
+  &__information {
+    color: #666666;
+    margin-bottom: 28px;
+    font-family: 'Source Sans 3';
+  }
+
+  &__person-name {
+    font-family: 'Libre Franklin';
+  }
+
+}
+
+@media only screen and (max-width:980px) {
+  .intro__img {
+    width: 600px;
+    height: auto;
+  }
+}
+
+@media only screen and (max-width:840px) {
+  .intro__img {
+    width: 500px;
+
+  }
+}
+
+@media only screen and (max-width:735px) {
+  .intro__container {
+    flex-direction: column;
+  }
+
+  .intro__img {
+    width: 100%;
+
+  }
+
+  .intro__box {
+    margin: 0;
+    margin-top: 24px;
+    max-width: 100%;
+    text-align: center;
+  }
+}
